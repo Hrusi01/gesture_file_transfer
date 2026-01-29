@@ -31,5 +31,6 @@ image_to_share.png
 
 # IDEs
 .idea/
-.vscode/
 *.swp
+config.bat
+node_modules
